@@ -1,0 +1,9 @@
+PERSONAL EXPENSE TRACKER
+Name: lalita verma
+Total Expenses: 3
+food : Rs. 100.0
+travel : Rs. 200.0
+shopping : Rs. 50.0
+Total Amount: Rs. 350.0
+Daily Budget: Rs. 500.0
+Remaining Budget: Rs. 150.0
